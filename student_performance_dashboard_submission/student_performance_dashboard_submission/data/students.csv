@@ -1,0 +1,101 @@
+student_id,name,department,semester
+S001,Student_001,BCA,1
+S002,Student_002,BSc CS,1
+S003,Student_003,BCA,3
+S004,Student_004,BSc CS,1
+S005,Student_005,BBA,1
+S006,Student_006,BSc CS,2
+S007,Student_007,BCA,3
+S008,Student_008,BSc CS,3
+S009,Student_009,BCom,2
+S010,Student_010,BBA,3
+S011,Student_011,BCom,2
+S012,Student_012,BBA,2
+S013,Student_013,BCom,1
+S014,Student_014,BSc CS,1
+S015,Student_015,BCom,3
+S016,Student_016,BCA,3
+S017,Student_017,BSc CS,2
+S018,Student_018,BBA,3
+S019,Student_019,BBA,2
+S020,Student_020,BCA,1
+S021,Student_021,BBA,3
+S022,Student_022,BBA,2
+S023,Student_023,BBA,1
+S024,Student_024,BCA,1
+S025,Student_025,BBA,3
+S026,Student_026,BSc CS,1
+S027,Student_027,BCA,3
+S028,Student_028,BSc CS,1
+S029,Student_029,BCom,1
+S030,Student_030,BCA,1
+S031,Student_031,BCA,1
+S032,Student_032,BCom,1
+S033,Student_033,BCA,3
+S034,Student_034,BCA,3
+S035,Student_035,BCA,2
+S036,Student_036,BSc CS,2
+S037,Student_037,BCom,3
+S038,Student_038,BSc CS,2
+S039,Student_039,BBA,3
+S040,Student_040,BCA,1
+S041,Student_041,BSc CS,3
+S042,Student_042,BCA,3
+S043,Student_043,BBA,1
+S044,Student_044,BCA,2
+S045,Student_045,BBA,1
+S046,Student_046,BCom,3
+S047,Student_047,BCA,1
+S048,Student_048,BCA,2
+S049,Student_049,BBA,1
+S050,Student_050,BBA,2
+S051,Student_051,BSc CS,3
+S052,Student_052,BBA,2
+S053,Student_053,BCA,3
+S054,Student_054,BBA,3
+S055,Student_055,BBA,2
+S056,Student_056,BBA,2
+S057,Student_057,BBA,2
+S058,Student_058,BBA,3
+S059,Student_059,BSc CS,1
+S060,Student_060,BSc CS,3
+S061,Student_061,BCA,1
+S062,Student_062,BSc CS,1
+S063,Student_063,BCom,1
+S064,Student_064,BCom,3
+S065,Student_065,BBA,2
+S066,Student_066,BSc CS,3
+S067,Student_067,BCA,1
+S068,Student_068,BBA,2
+S069,Student_069,BCom,2
+S070,Student_070,BSc CS,3
+S071,Student_071,BCom,1
+S072,Student_072,BBA,2
+S073,Student_073,BCA,2
+S074,Student_074,BCA,3
+S075,Student_075,BBA,2
+S076,Student_076,BCA,2
+S077,Student_077,BCA,3
+S078,Student_078,BCA,3
+S079,Student_079,BBA,3
+S080,Student_080,BBA,3
+S081,Student_081,BSc CS,1
+S082,Student_082,BCA,2
+S083,Student_083,BBA,2
+S084,Student_084,BSc CS,3
+S085,Student_085,BCA,2
+S086,Student_086,BCom,3
+S087,Student_087,BSc CS,1
+S088,Student_088,BCom,2
+S089,Student_089,BBA,1
+S090,Student_090,BSc CS,3
+S091,Student_091,BCom,2
+S092,Student_092,BCA,2
+S093,Student_093,BCA,1
+S094,Student_094,BCom,2
+S095,Student_095,BSc CS,2
+S096,Student_096,BCA,2
+S097,Student_097,BBA,3
+S098,Student_098,BCA,3
+S099,Student_099,BSc CS,2
+S100,Student_100,BCom,2

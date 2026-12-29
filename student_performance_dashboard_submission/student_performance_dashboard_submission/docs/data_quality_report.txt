@@ -1,0 +1,9 @@
+DATA QUALITY REPORT - STUDENT PERFORMANCE & ATTENDANCE
+==========================================================
+Total Students: 100
+Total Subject Mark Records: 500
+Duplicate Student IDs: 0
+Absent Mark Entries (Missing/AB): 10
+Missing Attendance Entries: 0
+Low Attendance Students (< 75%): 14
+Tied Ranks Count (students sharing a rank): 39
